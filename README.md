@@ -6,12 +6,12 @@
 
 <p align="center">
   macOS-inspired isolated multi-instance manager for Windows — pre-configured for <strong>Zalo PC</strong>.<br/>
-  Cobalt Blue Edition • Native Windows Setup Installer • Smooth Micro-Animations • Authenticode-Ready.
+  Native Windows Setup Installer • Smooth Micro-Animations • Authenticode-Ready.
 </p>
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0B0D14?style=flat-square" />
-  <img alt="Theme" src="https://img.shields.io/badge/theme-Cobalt%20Blue-2563EB?style=flat-square" />
+  <img alt="Theme" src="https://img.shields.io/badge/theme-Blue-2563EB?style=flat-square" />
   <img alt="Python" src="https://img.shields.io/badge/python-3.10%2B-3B82F6?style=flat-square" />
   <img alt="License" src="https://img.shields.io/badge/license-Apache%202.0-10B981?style=flat-square" />
 </p>
@@ -50,7 +50,7 @@ Push this repository and tag `v1.2.0`:
 ```powershell
 git init
 git add .
-git commit -m "feat: release LEHA Multi Manager v1.2.0 (Cobalt Blue macOS Edition)"
+git commit -m "feat: release LEHA Multi Manager v1.2.0"
 git branch -M main
 git remote add origin https://github.com/<your-username>/LEHA-Multi-Manager.git
 git push -u origin main
@@ -65,8 +65,8 @@ GitHub Actions (`.github/workflows/release.yml`) automatically builds, tests, ve
 ## Features
 
 - **Zalo-First Default**: Automatically locates `Zalo.exe` across standard paths and the Windows Registry.
-- **macOS-Grade Cobalt Blue UI**: Native Windows 11 DWM rounded corners & unified caption bar, cubic-eased theme switch, breathing status pulses, hover-elevating profile cards, and floating HUD toast notifications.
-- **Locked Cobalt Glass Icon Everywhere**: Strict 8-size Microsoft ICO (`16–256px` DIB + PNG) + Win32 `WM_SETICON` + `SetClassLongPtrW` + `AppUserModelID`.
+- **macOS-Grade Blue UI**: Native Windows 11 DWM rounded corners & unified caption bar, cubic-eased theme switch, breathing status pulses, hover-elevating profile cards, and floating HUD toast notifications.
+- **Locked Glass Icon Everywhere**: Strict 8-size Microsoft ICO (`16–256px` DIB + PNG) + Win32 `WM_SETICON` + `SetClassLongPtrW` + `AppUserModelID`.
 - **True Profile Isolation**: Dedicated `USERPROFILE`, `APPDATA`, `LOCALAPPDATA`, and `--user-data-dir` per profile; upgrade-safe persistence in `%LocalAppData%\LEHA\MultiManager` when installed.
 - **Zero Binary Tampering**: Window titles and icons of cloned apps are updated strictly in RAM.
 - **Per-Profile Proxy & Virtual HWID**: Supports `http`, `https`, `socks4`, `socks5` plus async SOCKS5 discovery.
