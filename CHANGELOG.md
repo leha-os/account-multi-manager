@@ -5,7 +5,7 @@ All notable changes to **LEHA Multi Manager** will be documented in this file.
 ## [1.2.0] - 2026-12-27
 
 ### Added
-- **Option 02 — Cobalt Blue (macOS & Zalo Pro) Identity**: Frosted sapphire-glass layered logo (`assets/logo.svg`, `assets/logo.png`, strict 8-size `assets/app_icon.ico`) paired with a clean dark/light Cobalt Blue (`#2563EB`) interface.
+- **Option 02 — Blue (macOS & Zalo Pro) Identity**: Frosted sapphire-glass layered logo (`assets/logo.svg`, `assets/logo.png`, strict 8-size `assets/app_icon.ico`) paired with a clean dark/light Blue (`#2563EB`) interface.
 - **Native Windows 11 macOS-Style Window Chrome**: Uses `DwmSetWindowAttribute` for rounded window corners, hairline border, and a seamless unified titlebar matching the top header bar.
 - **Smooth Micro-Animations**:
   - Cubic-eased 60fps window fade-in on launch.
