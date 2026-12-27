@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="512" height="512">
+  <defs>
+    <linearGradient id="bgNavy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#162238"/>
+      <stop offset="55%" stop-color="#0C1324"/>
+      <stop offset="100%" stop-color="#080B14"/>
+    </linearGradient>
+    <radialGradient id="cobaltGlow" cx="56%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cobaltRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2A70EB"/>
+      <stop offset="24%" stop-color="#70BFFF"/>
+      <stop offset="44%" stop-color="#BCE3FF"/>
+      <stop offset="68%" stop-color="#2E75F5"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="lIce" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FCFF"/>
+      <stop offset="100%" stop-color="#94CEFF"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="8" dy="14" stdDeviation="18" flood-color="#020612" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+
+  <rect x="42" y="42" width="940" height="940" rx="218" fill="url(#bgNavy)"/>
+  <rect x="42" y="42" width="940" height="940" rx="218" fill="url(#cobaltGlow)"/>
+  <rect x="47" y="47" width="930" height="930" rx="213" fill="none" stroke="url(#cobaltRim)" stroke-width="21"/>
+
+  <rect x="195" y="190" width="395" height="440" rx="74" fill="#2A58B8" fill-opacity="0.34" stroke="url(#cobaltRim)" stroke-opacity="0.82" stroke-width="9" filter="url(#cardShadow)"/>
+  <rect x="295" y="280" width="395" height="440" rx="74" fill="#1F4AA8" fill-opacity="0.50" stroke="url(#cobaltRim)" stroke-opacity="0.90" stroke-width="10" filter="url(#cardShadow)"/>
+  <rect x="405" y="372" width="395" height="445" rx="74" fill="#132F78" fill-opacity="0.78" stroke="url(#cobaltRim)" stroke-width="13" filter="url(#cardShadow)"/>
+
+  <path d="M 513 461 H 547 A 12 12 0 0 1 559 473 V 671 H 704 A 12 12 0 0 1 716 683 V 716 A 12 12 0 0 1 704 728 H 513 A 12 12 0 0 1 501 716 V 473 A 12 12 0 0 1 513 461 Z" fill="url(#lIce)" filter="url(#cardShadow)"/>
+</svg>
