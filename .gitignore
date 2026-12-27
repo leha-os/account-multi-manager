@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Build & release artifacts
+dist/
+FINAL/
+build/LEHA_Multi_Manager/
+build_log.txt
+leha_crash.log
+
+# User runtime data
+Profiles/
+Custom_Icons/
+instances_config.json
+*.json.tmp
+
+# Code signing secrets (NEVER commit)
+*.pfx
+*.p12
+*.cer
+*.crt
+*.key
+*.spc
+*.pvk
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
