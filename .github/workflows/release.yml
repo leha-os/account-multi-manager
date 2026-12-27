@@ -14,6 +14,9 @@ permissions:
 jobs:
   build-windows:
     runs-on: windows-latest
+    env:
+      SIGN_CERT_BASE64: ${{ secrets.SIGN_CERT_BASE64 }}
+      SIGN_CERT_PASSWORD: ${{ secrets.SIGN_CERT_PASSWORD }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -39,7 +42,7 @@ jobs:
         run: python scripts/verify_exe_icon.py dist/LEHA_Multi_Manager.exe
 
       - name: Code-sign app executable (when signing secrets are configured)
-        if: ${{ secrets.SIGN_CERT_BASE64 != '' && secrets.SIGN_CERT_PASSWORD != '' }}
+        if: ${{ env.SIGN_CERT_BASE64 != '' && env.SIGN_CERT_PASSWORD != '' }}
         shell: pwsh
         env:
           SIGN_CERT_BASE64: ${{ secrets.SIGN_CERT_BASE64 }}
@@ -73,7 +76,7 @@ jobs:
         run: python scripts/verify_exe_icon.py FINAL/LEHA_Multi_Manager_Setup_1.2.0.exe
 
       - name: Code-sign Windows Setup Installer (when signing secrets are configured)
-        if: ${{ secrets.SIGN_CERT_BASE64 != '' && secrets.SIGN_CERT_PASSWORD != '' }}
+        if: ${{ env.SIGN_CERT_BASE64 != '' && env.SIGN_CERT_PASSWORD != '' }}
         shell: pwsh
         env:
           SIGN_CERT_BASE64: ${{ secrets.SIGN_CERT_BASE64 }}
