@@ -6,7 +6,7 @@
 
 <p align="center">
   macOS-inspired isolated multi-instance manager for Windows — pre-configured for <strong>Zalo PC</strong>.<br/>
-  Native Windows Setup Installer • Smooth Micro-Animations • Authenticode-Ready.
+  Native Windows Setup Installer • Micro-animations.
 </p>
 
 <p align="center">
@@ -45,14 +45,14 @@ Unzip the repository and double-click **`1_BUILD_FINAL.bat`** (requires Python 3
 
 ## Automated GitHub Releases
 
-Push this repository and tag `v1.2.0`:
+Tag a release `v1.2.0`:
 
 ```powershell
-git init
-git add .
-git commit -m "feat: release LEHA Multi Manager v1.2.0"
-git branch -M main
-git remote add origin https://github.com/<your-username>/LEHA-Multi-Manager.git
+
+
+
+
+
 git push -u origin main
 git tag v1.2.0
 git push origin v1.2.0
@@ -65,7 +65,7 @@ GitHub Actions (`.github/workflows/release.yml`) automatically builds, tests, ve
 ## Features
 
 - **Zalo-First Default**: Automatically locates `Zalo.exe` across standard paths and the Windows Registry.
-- **macOS-Grade Blue UI**: Native Windows 11 DWM rounded corners & unified caption bar, cubic-eased theme switch, breathing status pulses, hover-elevating profile cards, and floating HUD toast notifications.
+- **macOS-style Blue UI**: Native Windows 11 DWM rounded corners & unified caption bar, cubic-eased theme switch, breathing status pulses, hover-elevating profile cards, and floating HUD toast notifications.
 - **Locked Glass Icon Everywhere**: Strict 8-size Microsoft ICO (`16–256px` DIB + PNG) + Win32 `WM_SETICON` + `SetClassLongPtrW` + `AppUserModelID`.
 - **True Profile Isolation**: Dedicated `USERPROFILE`, `APPDATA`, `LOCALAPPDATA`, and `--user-data-dir` per profile; upgrade-safe persistence in `%LocalAppData%\LEHA\MultiManager` when installed.
 - **Zero Binary Tampering**: Window titles and icons of cloned apps are updated strictly in RAM.
